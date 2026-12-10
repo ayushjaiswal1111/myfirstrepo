@@ -1,8 +1,8 @@
 # myfirstrepo
-implementation for my first repository.
+creation of my first repository.
 
 # firstChange
-my line of change
+my line of change.
 
 
 
