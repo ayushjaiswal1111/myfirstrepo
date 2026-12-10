@@ -1,8 +1,25 @@
 # myfirstrepo
-creation of my first repository.
 
-# firstChange
-my line of change.
+My first GitHub repository, created as part of my journey into programming and version control.
+
+## Contents
+
+- `index.html` - HTML practice file.
+- `style.css` - CSS practice file.
+- `README.md` - Repository documentation.
+
+## Learning Objectives
+
+Through this repository, I am getting familiar with:
+
+- Creating and organising GitHub repositories.
+- Understanding basic Git version-control workflows.
+- Tracking changes through commits.
+- Working with project files in VS Code.
+
+## Current Status
+
+This is an introductory practice repository. I will continue building on my technical knowledge through hands-on learning and implementation.
 
 
 
