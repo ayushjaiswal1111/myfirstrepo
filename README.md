@@ -4,8 +4,8 @@ My first GitHub repository, created as part of my journey into programming and v
 
 ## Contents
 
-- `index.html` - HTML practice file.
-- `style.css` - CSS practice file.
+- `index.html` - Basic HTML document structure with fundamental tags.
+- `style.css` - Empty CSS file created for future styling practice.
 - `README.md` - Repository documentation.
 
 ## Learning Objectives
